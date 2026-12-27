@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="John Michael Cagadas, Full Stack Developer. 6 years building custom systems, frontend and backend." />
+</p>
 
 <p align="center">
   <a href="mailto:johnmichaelcagadas@gmail.com?subject=Project%20Inquiry"><img src="https://img.shields.io/badge/Get%20a%20free%20quote-00C4FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Get a free quote" /></a>
@@ -12,10 +14,6 @@
   <img src="https://img.shields.io/badge/Status-Open%20for%20freelance-22c55e?style=flat" alt="Open for freelance" />
   <img src="https://img.shields.io/badge/Based%20in-Philippines-0038A8?style=flat" alt="Based in the Philippines" />
   <img src="https://komarev.com/ghpvc/?username=AreYouLucky&label=Profile%20views&color=00C4FF&style=flat" alt="Profile views" />
-</p>
-
-<p align="center">
-  <img width="90%" src="https://drive.google.com/uc?export=download&id=1c4HrpvUPbrwKYJkj_Eapki7pzSwX6AWD" alt="Banner" />
 </p>
 
 ## 👋 Hi, I'm John
