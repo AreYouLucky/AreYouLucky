@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="John Michael Cagadas, Full Stack Developer. 6 years building custom systems, frontend and backend." />
-</p>
+
 
 <p align="center">
   <a href="mailto:johnmichaelcagadas@gmail.com?subject=Project%20Inquiry"><img src="https://img.shields.io/badge/Get%20a%20free%20quote-00C4FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Get a free quote" /></a>
